@@ -26,20 +26,25 @@
     enable = true;
     overrideConfig = true;
 
-    input.mice = [
-      {
-        acceleration = 0.1;
-        accelerationProfile = "none";
-        enable = true;
-        leftHanded = false;
-        middleButtonEmulation = false;
-        name = "Beken 2.4G Wireless Device";
-        productId = "fa60";
-        vendorId = "1d57";
-        naturalScroll = false;
-        scrollSpeed = 1;
-      }
-    ];
+    input = {
+      mice = [
+        {
+          acceleration = 0.1;
+          accelerationProfile = "none";
+          enable = true;
+          leftHanded = false;
+          middleButtonEmulation = false;
+          name = "Beken 2.4G Wireless Device";
+          productId = "fa60";
+          vendorId = "1d57";
+          naturalScroll = false;
+          scrollSpeed = 1;
+        }
+      ];
+      keyboard.layouts = [
+        { layout = "pl"; }
+      ];
+    };
 
     kwin.effects.shakeCursor.enable = false;
 
