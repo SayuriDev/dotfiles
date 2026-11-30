@@ -81,9 +81,9 @@
       },
       "border": {
         "enabled": true,
-        "customSides": false,
+        "customSides": true,
         "custom": {
-          "widths": { "left": 0, "bottom": 3, "right": 0, "top": 0 },
+          "widths": { "left": 0, "bottom": 1, "right": 1, "top": 1 },
           "margin": {
             "enabled": false,
             "side": { "right": 0, "left": 0, "top": 0, "bottom": 0 }
@@ -103,7 +103,7 @@
           "lightnessValue": 0.5,
           "saturationValue": 0.5,
           "alpha": 0.5,
-          "systemColor": "textColor",
+          "systemColor": "disabledTextColor",
           "systemColorSet": "View",
           "custom": "#ff6c06",
           "list": [
