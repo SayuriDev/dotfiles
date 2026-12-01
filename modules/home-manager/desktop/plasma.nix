@@ -46,7 +46,24 @@
       ];
     };
 
-    kwin.effects.shakeCursor.enable = false;
+    kwin = {
+      effects.shakeCursor.enable = false;
+      nightLight = {
+        enable = true;
+        mode = "times";
+        transitionTime = 30;
+
+        temperature = {
+          day = 6500;
+          night = 4500;
+        };
+
+        time = {
+          morning = "05:00";
+          evening = "19:50";
+        };
+      };
+    };
 
     workspace = {
       # lookAndFeel = "org.kde.breezedark.desktop";
