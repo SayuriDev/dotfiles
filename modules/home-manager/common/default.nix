@@ -50,6 +50,7 @@
       prismlauncher
       osu-lazer-bin
       anki-bin
+      telegram-desktop
     ]
     ++ [
       pkgs-stable.pulsar
