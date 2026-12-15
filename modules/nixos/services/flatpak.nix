@@ -13,6 +13,7 @@
       "com.usebottles.bottles"
       "org.vinegarhq.Sober"
       "com.heroicgameslauncher.hgl"
+      "org.freecad.FreeCAD"
     ];
   };
 }

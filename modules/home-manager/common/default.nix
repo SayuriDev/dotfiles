@@ -44,7 +44,6 @@
       obs-studio
       kdePackages.gwenview
       teams-for-linux
-      freecad
       qalculate-qt
       vscode-fhs
       prismlauncher
