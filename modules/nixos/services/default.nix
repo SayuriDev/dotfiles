@@ -10,5 +10,6 @@
     ./smartd.nix
     ./virtualisation.nix
     ./printing.nix
+    ./bluetooth.nix
   ];
 }
